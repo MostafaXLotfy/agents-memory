@@ -1,0 +1,54 @@
+---
+title: can you give me command to uninstall elephent goldfish skill ?
+session_id: 22ace97e-ae7d-4ac7-a601-680c7eecadb1
+agent: antigravity-cli
+tier: episodic
+summary: 5 prompts, 3 completed tool calls.
+type: Session Summary
+description: 5 prompts, 3 completed tool calls.
+sources:
+- resource: ai-memory://session/22ace97e-ae7d-4ac7-a601-680c7eecadb1
+  author: process:antigravity-cli
+generated:
+  by: process:ai-memory/3.6.5
+  at: 2026-11-29T13:49:27Z
+---
+# can you give me command to uninstall elephent goldfish skill ?
+
+## Session metadata
+
+- **session_id:** `22ace97e-ae7d-4ac7-a601-680c7eecadb1`
+- **started_at:** 2026-11-29T13:49:27Z
+- **observations:** 13
+
+A stop was recorded but no session end; the session may have exited mid-task.
+
+## Prompts
+
+1. can you give me command to uninstall elephent goldfish skill ?
+2. give me also command to update agy fast
+3. /fzi/ids/ir517/.gemini/config/plugins/agy-fast/install.sh update
+4. how to relaod agy when I am using it ssh ?
+5. == self-check
+
+## Tool calls
+
+- `tool non-file`: 3
+
+## Raw observations
+
+- `user-prompt` @ 2026-11-29T13:37:47Z — can you give me command to uninstall elephent goldfish skill ?
+- `user-prompt` @ 2026-11-29T13:40:02Z — give me also command to update agy fast
+- `user-prompt` @ 2026-11-29T13:40:32Z — /fzi/ids/ir517/.gemini/config/plugins/agy-fast/install.sh update
+- `user-prompt` @ 2026-11-29T13:41:55Z — how to relaod agy when I am using it ssh ?
+- `user-prompt` @ 2026-11-29T13:46:36Z — == self-check
+- `session-start` @ 2026-11-29T13:49:27Z — session-start
+- `pre-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `post-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `pre-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `post-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `pre-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `post-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `stop` @ 2026-11-29T13:49:27Z — stop
+
+_Synthesised by ai-memory (M3, no-LLM heuristic)._
