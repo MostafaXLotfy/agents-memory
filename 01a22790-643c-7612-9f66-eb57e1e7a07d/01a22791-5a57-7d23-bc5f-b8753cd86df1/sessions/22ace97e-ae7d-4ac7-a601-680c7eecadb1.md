@@ -3,9 +3,9 @@ title: can you give me command to uninstall elephent goldfish skill ?
 session_id: 22ace97e-ae7d-4ac7-a601-680c7eecadb1
 agent: antigravity-cli
 tier: episodic
-summary: 5 prompts, 3 completed tool calls.
+summary: 6 prompts, 4 completed tool calls.
 type: Session Summary
-description: 5 prompts, 3 completed tool calls.
+description: 6 prompts, 4 completed tool calls.
 sources:
 - resource: ai-memory://session/22ace97e-ae7d-4ac7-a601-680c7eecadb1
   author: process:antigravity-cli
@@ -19,7 +19,7 @@ generated:
 
 - **session_id:** `22ace97e-ae7d-4ac7-a601-680c7eecadb1`
 - **started_at:** 2026-11-29T13:49:27Z
-- **observations:** 13
+- **observations:** 17
 
 A stop was recorded but no session end; the session may have exited mid-task.
 
@@ -30,9 +30,11 @@ A stop was recorded but no session end; the session may have exited mid-task.
 3. /fzi/ids/ir517/.gemini/config/plugins/agy-fast/install.sh update
 4. how to relaod agy when I am using it ssh ?
 5. == self-check
+6. ● ai-memory.service - ai-memory MCP server (user service)
 
 ## Tool calls
 
+- `tool file`: 1
 - `tool non-file`: 3
 
 ## Raw observations
@@ -42,6 +44,7 @@ A stop was recorded but no session end; the session may have exited mid-task.
 - `user-prompt` @ 2026-11-29T13:40:32Z — /fzi/ids/ir517/.gemini/config/plugins/agy-fast/install.sh update
 - `user-prompt` @ 2026-11-29T13:41:55Z — how to relaod agy when I am using it ssh ?
 - `user-prompt` @ 2026-11-29T13:46:36Z — == self-check
+- `user-prompt` @ 2026-11-29T13:47:25Z — ● ai-memory.service - ai-memory MCP server (user service)
 - `session-start` @ 2026-11-29T13:49:27Z — session-start
 - `pre-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
 - `post-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
@@ -49,6 +52,9 @@ A stop was recorded but no session end; the session may have exited mid-task.
 - `post-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
 - `pre-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
 - `post-tool-use` @ 2026-11-29T13:49:27Z — tool non-file
+- `stop` @ 2026-11-29T13:49:27Z — stop
+- `pre-tool-use` @ 2026-11-29T13:49:27Z — tool file
+- `post-tool-use` @ 2026-11-29T13:49:27Z — tool file
 - `stop` @ 2026-11-29T13:49:27Z — stop
 
 _Synthesised by ai-memory (M3, no-LLM heuristic)._
