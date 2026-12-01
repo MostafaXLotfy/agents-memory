@@ -3,15 +3,15 @@ title: seeing @[temporal_consistency_loss_research.md] and @[temporal_consistenc
 session_id: 0973ddbc-05bd-47ac-acf0-bba66e7b996c
 agent: antigravity-cli
 tier: episodic
-summary: 5 prompts, 10 completed tool calls.
+summary: 6 prompts, 14 completed tool calls.
 type: Session Summary
-description: 5 prompts, 10 completed tool calls.
+description: 6 prompts, 14 completed tool calls.
 sources:
 - resource: ai-memory://session/0973ddbc-05bd-47ac-acf0-bba66e7b996c
   author: process:antigravity-cli
 generated:
   by: process:ai-memory/3.6.5
-  at: 2026-12-01T23:38:23Z
+  at: 2026-12-01T23:39:44Z
 ---
 # seeing @[temporal_consistency_loss_research.md] and @[temporal_consistency_loss…
 
@@ -19,7 +19,7 @@ generated:
 
 - **session_id:** `0973ddbc-05bd-47ac-acf0-bba66e7b996c`
 - **started_at:** 2026-12-01T23:06:50Z
-- **observations:** 31
+- **observations:** 41
 
 A stop was recorded but no session end; the session may have exited mid-task.
 
@@ -30,10 +30,11 @@ A stop was recorded but no session end; the session may have exited mid-task.
 3. so we will have different keeping of things in track manager (that's what I rea…
 4. ok ok 
 5. modify the files so that everything I asked about is clarified
+6. /learn
 
 ## Tool calls
 
-- `tool file`: 7
+- `tool file`: 11
 - `tool unknown`: 3
 
 ## Raw observations
@@ -69,5 +70,15 @@ A stop was recorded but no session end; the session may have exited mid-task.
 - `pre-tool-use` @ 2026-12-01T23:38:23Z — tool unknown
 - `post-tool-use` @ 2026-12-01T23:38:23Z — tool unknown
 - `stop` @ 2026-12-01T23:38:23Z — stop
+- `user-prompt` @ 2026-12-01T23:38:31Z — /learn
+- `pre-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `post-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `pre-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `post-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `pre-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `post-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `pre-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `post-tool-use` @ 2026-12-01T23:39:44Z — tool file
+- `stop` @ 2026-12-01T23:39:44Z — stop
 
 _Synthesised by ai-memory (M3, no-LLM heuristic)._
