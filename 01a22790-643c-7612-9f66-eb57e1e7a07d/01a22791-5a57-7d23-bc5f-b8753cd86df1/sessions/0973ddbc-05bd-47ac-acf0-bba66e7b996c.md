@@ -3,15 +3,15 @@ title: seeing @[temporal_consistency_loss_research.md] and @[temporal_consistenc
 session_id: 0973ddbc-05bd-47ac-acf0-bba66e7b996c
 agent: antigravity-cli
 tier: episodic
-summary: 12 prompts, 29 completed tool calls.
+summary: 13 prompts, 30 completed tool calls.
 type: Session Summary
-description: 12 prompts, 29 completed tool calls.
+description: 13 prompts, 30 completed tool calls.
 sources:
 - resource: ai-memory://session/0973ddbc-05bd-47ac-acf0-bba66e7b996c
   author: process:antigravity-cli
 generated:
   by: process:ai-memory/3.6.5
-  at: 2026-12-01T23:50:07Z
+  at: 2026-12-01T23:51:08Z
 ---
 # seeing @[temporal_consistency_loss_research.md] and @[temporal_consistency_loss…
 
@@ -19,7 +19,7 @@ generated:
 
 - **session_id:** `0973ddbc-05bd-47ac-acf0-bba66e7b996c`
 - **started_at:** 2026-12-01T23:06:50Z
-- **observations:** 84
+- **observations:** 88
 
 A stop was recorded but no session end; the session may have exited mid-task.
 
@@ -37,12 +37,13 @@ A stop was recorded but no session end; the session may have exited mid-task.
 10. hmm, ok for the first two types of numbers are they reliable or anything to tak…
 11. ok ok 
 12. review it again independently
+13. fix them
 
 ## Tool calls
 
 - `tool file`: 23
 - `tool non-file`: 1
-- `tool unknown`: 5
+- `tool unknown`: 6
 
 ## Raw observations
 
@@ -130,5 +131,9 @@ A stop was recorded but no session end; the session may have exited mid-task.
 - `pre-tool-use` @ 2026-12-01T23:50:07Z — tool file
 - `post-tool-use` @ 2026-12-01T23:50:07Z — tool file
 - `stop` @ 2026-12-01T23:50:07Z — stop
+- `user-prompt` @ 2026-12-01T23:50:26Z — fix them
+- `pre-tool-use` @ 2026-12-01T23:51:08Z — tool unknown
+- `post-tool-use` @ 2026-12-01T23:51:08Z — tool unknown
+- `stop` @ 2026-12-01T23:51:08Z — stop
 
 _Synthesised by ai-memory (M3, no-LLM heuristic)._
