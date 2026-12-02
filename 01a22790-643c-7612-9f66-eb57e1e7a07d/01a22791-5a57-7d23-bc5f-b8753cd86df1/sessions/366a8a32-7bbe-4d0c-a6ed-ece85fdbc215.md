@@ -3,15 +3,15 @@ title: can you fix the hook the prevents agy cli calls from other agents ? it's 
 session_id: 366a8a32-7bbe-4d0c-a6ed-ece85fdbc215
 agent: antigravity-cli
 tier: episodic
-summary: 2 prompts, 20 completed tool calls.
+summary: 3 prompts, 24 completed tool calls.
 type: Session Summary
-description: 2 prompts, 20 completed tool calls.
+description: 3 prompts, 24 completed tool calls.
 sources:
 - resource: ai-memory://session/366a8a32-7bbe-4d0c-a6ed-ece85fdbc215
   author: process:antigravity-cli
 generated:
   by: process:ai-memory/3.6.5
-  at: 2026-12-02T15:40:13Z
+  at: 2026-12-02T15:41:29Z
 ---
 # can you fix the hook the prevents agy cli calls from other agents ? it's not ag…
 
@@ -19,7 +19,7 @@ generated:
 
 - **session_id:** `366a8a32-7bbe-4d0c-a6ed-ece85fdbc215`
 - **started_at:** 2026-12-02T15:36:50Z
-- **observations:** 45
+- **observations:** 55
 
 A stop was recorded but no session end; the session may have exited mid-task.
 
@@ -27,11 +27,12 @@ A stop was recorded but no session end; the session may have exited mid-task.
 
 1. can you fix the hook the prevents agy cli calls from other agents ? it's not ag…
 2. also give me cli update for agy command
+3. I want update command not this
 
 ## Tool calls
 
 - `tool file`: 9
-- `tool non-file`: 9
+- `tool non-file`: 13
 - `tool unknown`: 2
 
 ## Raw observations
@@ -81,5 +82,15 @@ A stop was recorded but no session end; the session may have exited mid-task.
 - `pre-tool-use` @ 2026-12-02T15:40:13Z — tool non-file
 - `post-tool-use` @ 2026-12-02T15:40:13Z — tool non-file
 - `stop` @ 2026-12-02T15:40:13Z — stop
+- `user-prompt` @ 2026-12-02T15:41:03Z — I want update command not this
+- `pre-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `post-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `pre-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `post-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `pre-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `post-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `pre-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `post-tool-use` @ 2026-12-02T15:41:29Z — tool non-file
+- `stop` @ 2026-12-02T15:41:29Z — stop
 
 _Synthesised by ai-memory (M3, no-LLM heuristic)._
