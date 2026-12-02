@@ -1,26 +1,29 @@
 ---
 kind: decision
-abstract: Inference-first, data-gated Parallel Math Filter + 1-Step Unified Track Manager with closed-form adaptive optimal-omega* CI and JS-discounted evidential class pooling before instance_bank.cache().
+abstract: Superseded by decisions/sparsedrive-minimal-ood-tracker.md (previous 22-knob GNN-IPDA + optimal-omega* CI + JS-discounted pooling spec).
 entities:
 - sparsedrive
 - instance-bank
 - covariance-intersection
 - re-edl
 - tracking
+relations:
+  contradicts:
+  - decisions/sparsedrive-minimal-ood-tracker
 tags:
 - tracking
 - uncertainty
 - architecture
-pinned: true
+- superseded
 tier: semantic
 type: Decision
 generated:
   by: process:ai-memory/3.6.5
-  at: 2026-11-30T19:47:06Z
+  at: 2026-12-02T15:09:21Z
 ---
 # SparseDrive Parallel Math Filter & 1-Step Unified Track Manager
 
-**Status:** accepted
+**Status:** superseded by [[decisions/sparsedrive-minimal-ood-tracker]]
 
 ## Context
 Stage-1 SparseDrive uncertainty models produce $3\times 3$ center covariance $\Sigma_c$, $3\times 3$ size covariance $\Sigma_s$, $(K+1)$-class Re-EDL beliefs, and point velocity `(VX, VY)` (no velocity uncertainty head). `InstanceBank.cache()` (`detection3d_uncertainty_head.py:451`) and Stage-2 `motion_plan_head.forward()` (`sparsedrive_head.py:57`) execute before `post_process()`, while `decoder.decode()` drops covariance and per-class $\alpha$.
