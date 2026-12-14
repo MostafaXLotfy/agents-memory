@@ -1,5 +1,5 @@
 ---
-title: Lint report 2026-12-11
+title: Lint report 2026-12-14
 tier: semantic
 kind: lint-report
 findings: 1
@@ -10,7 +10,7 @@ warning_pages:
 type: Lint Report
 generated:
   by: process:ai-memory/3.6.5
-  at: 2026-12-11T16:44:53Z
+  at: 2026-12-14T06:57:27Z
 ---
 # Lint findings
 
